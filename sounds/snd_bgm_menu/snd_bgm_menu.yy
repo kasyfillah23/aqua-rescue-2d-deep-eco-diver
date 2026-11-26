@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_bgm_menu",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":104.724266,
+  "exportDir":"",
+  "name":"snd_bgm_menu",
+  "parent":{
+    "name":"AquaRescue2D_Final",
+    "path":"AquaRescue2D_Final.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_bgm_menu.ogg",
+  "volume":1.0,
+}

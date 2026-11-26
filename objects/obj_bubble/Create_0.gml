@@ -1,0 +1,1 @@
+hspeed = -4; // Melayang santai ke kiri

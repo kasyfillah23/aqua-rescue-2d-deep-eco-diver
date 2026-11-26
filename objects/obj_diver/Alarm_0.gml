@@ -1,0 +1,1 @@
+is_stunned = false; // Efek stun selesai setelah 1.5 detik
